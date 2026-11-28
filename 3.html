@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الجلسة الدراسية | جلسة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="z.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="1.html" class="logo">جلسة دراسية</a>
+      <nav aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="1.html" class="nav-link">الرئيسية</a></li>
+          <li><a href="2.html" class="nav-link">التسجيل</a></li>
+          <li><a href="3.html" class="nav-link active" aria-current="page">الجلسة</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container">
+      <header class="section-header">
+        <h1>جلسة التركيز الدراسية</h1>
+        <p>هيّئي بيئتك، اختاري موضوعك، وابدئي رحلة إنجاز هادئة ومثمرة</p>
+      </header>
+      <div class="session-layout">
+        <section class="card form-card" aria-labelledby="setup-heading">
+          <h2 id="setup-heading" class="card-title">إعداد الجلسة</h2>
+
+          <form action="#timer-demo" method="get" class="styled-form">
+            <fieldset class="form-fieldset">
+              <legend>تفاصيل الجلسة والوقت</legend>
+
+              <div class="form-group">
+                <label for="session-subject">اختاري المادة <span class="required-mark">*</span></label>
+                <select id="session-subject" name="session_subject" required>
+                  <option value="" disabled selected>اختاري المادة من قائمتك...</option>
+                  <option value="algorithms">الخوارزميات وبنى المعطيات</option>
+                  <option value="se">برمجة الويب</option>
+                  <option value="db">البرمجة المتقدمة</option>
+                  <option value="ai">الدارات المنطقية</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="session-topic">موضوع الجلسة <span class="required-mark">*</span></label>
+                <input 
+                  type="text" 
+                  id="session-topic" 
+                  name="session_topic" 
+                  placeholder="مثال: مراجعة  الفصل السابع" 
+                  required
+                >
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="focus-duration">مدة التركيز</label>
+                  <select id="focus-duration" name="focus_duration">
+                    <option value="25" selected>25 دقيقة (بومودورو)</option>
+                    <option value="45">45 دقيقة (تركيز متوسط)</option>
+                    <option value="50">50 دقيقة (تركيز عميق)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="break-duration">مدة الراحة</label>
+                  <select id="break-duration" name="break_duration">
+                    <option value="5" selected>5 دقائق</option>
+                    <option value="10">10 دقائق</option>
+                    <option value="15">15 دقيقة</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="sessions-count">عدد الجلسات</label>
+                <input 
+                  type="number" 
+                  id="sessions-count" 
+                  name="sessions_count" 
+                  min="1" 
+                  max="10" 
+                  value="3"
+                >
+              </div>
+            </fieldset>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-block">ابدأ الجلسة</button>
+            </div>
+          </form>
+        </section>
+        <div class="session-sidebar">          
+          <section id="timer-demo" class="card timer-card" aria-labelledby="timer-heading">
+            <h2 id="timer-heading" class="card-title">مؤقت الجلسة (عرض توضيحي)</h2>
+            <div class="timer-circle" role="timer" aria-label="الوقت المتبقي 25 دقيقة">
+              <span class="timer-status">وقت التركيز</span>
+              <span class="timer-digits">25:00</span>
+            </div>
+            <div class="timer-progress-wrapper">
+              <label for="session-progress" class="sr-only">تقدم الجلسة الحالية</label>
+              <progress id="session-progress" value="35" max="100" class="styled-progress">35%</progress>
+              <p class="demo-note">وضع المعاينة البصرية للمؤقت</p>
+            </div>
+          </section>
+          <aside class="study-tip" aria-label="نصيحة دراسية">
+            <div class="tip-icon" aria-hidden="true">💡</div>
+            <div>
+              <h3>نصيحة جلسة لك</h3>
+              <p>
+                ضعي هاتفك في غرفة أخرى أو على وضع "عدم الإزعاج" أثناء دقائق التركيز؛ الدماغ يحتاج إلى 15 دقيقة ليستعيد تركيزه العميق بعد كل إشعار!
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo">جلسة</span>
+        <p>رفيقتك اليومية لتنظيم الدراسة وتحقيق أهدافك الأكاديمية بهدوء.</p>
+      </div>
+  </footer>
+</body>
+</html>
